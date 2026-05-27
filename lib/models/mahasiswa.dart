@@ -13,5 +13,7 @@ class Mahasiswa {
     required this.kodeProdi,
     required this.angkatan,
      required this.nidnDosenPembimbing,
+
+     
   });
 }
